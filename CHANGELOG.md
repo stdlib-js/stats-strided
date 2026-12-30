@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
 ### Features
 
+-   [`be88476`](https://github.com/stdlib-js/stdlib/commit/be88476adb6b73d666f8cf053ac96c0c7595e75e) - add `stats/strided/pcorr` [(#17437)](https://github.com/stdlib-js/stdlib/pull/17437)
 -   [`186da96`](https://github.com/stdlib-js/stdlib/commit/186da962d135de86bc472bf56537f406a04ab883) - add `stats/strided/pcorrwd` [(#17292)](https://github.com/stdlib-js/stdlib/pull/17292)
 -   [`fc2d9cc`](https://github.com/stdlib-js/stdlib/commit/fc2d9cc29a0b018cb9ea608bd93553d5693013b1) - add `stats/strided/dmedian-sorted`
 -   [`18338ba`](https://github.com/stdlib-js/stdlib/commit/18338ba3da0035672404ba7e87827cad8675ba0a) - add `stats/strided/dmax-sorted`
@@ -59,6 +60,9 @@
 
 ### Bug Fixes
 
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893)
+-   [`15f2347`](https://github.com/stdlib-js/stdlib/commit/15f23473751e025b77a8284df5f2ec4134e6f575) - respect offset for single-element inputs across `stats/strided/*` [(#17842)](https://github.com/stdlib-js/stdlib/pull/17842)
+-   [`d049d5f`](https://github.com/stdlib-js/stdlib/commit/d049d5f8545fbbf5e2c816556ce3e4059612ea58) - respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` [(#17836)](https://github.com/stdlib-js/stdlib/pull/17836)
 -   [`b09c612`](https://github.com/stdlib-js/stdlib/commit/b09c612f9be0a34d98f1363ef795cb26d4b0525b) - use `offsetOut` when the output stride is negative [(#16735)](https://github.com/stdlib-js/stdlib/pull/16735)
 -   [`a0dea9a`](https://github.com/stdlib-js/stdlib/commit/a0dea9a69e82a3df2f7693f088b738db87d4c2d7) - widen main signature input type in `strided/meankbn2` [(#12498)](https://github.com/stdlib-js/stdlib/pull/12498)
 -   [`3945ae1`](https://github.com/stdlib-js/stdlib/commit/3945ae139f20ead76252483fa84dd83620bacc00) - add missing `correction` argument [(#12505)](https://github.com/stdlib-js/stdlib/pull/12505)
@@ -173,6 +177,40 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`f9e7960`](https://github.com/stdlib-js/stdlib/commit/f9e7960ee4e3f3b826dcc31fca49ff83814b22b4) - **refactor:** use `constants/float32/nan` in `stats/strided/svariancepn` [(#17869)](https://github.com/stdlib-js/stdlib/pull/17869) _(by Kartik)_
+-   [`12a8a9c`](https://github.com/stdlib-js/stdlib/commit/12a8a9c47c4c4bfc5bed91d82660c0283e922c0c) - **refactor:** use `constants/float64/nan` in `stats/strided/dmeanpw` [(#17866)](https://github.com/stdlib-js/stdlib/pull/17866) _(by Kartik)_
+-   [`74242fa`](https://github.com/stdlib-js/stdlib/commit/74242fa96d1e2ef9fbf68d888018cd3fc7fdbb27) - **refactor:** use `constants/float32/nan` in `stats/strided/smeanlipw` [(#17865)](https://github.com/stdlib-js/stdlib/pull/17865) _(by Kartik)_
+-   [`511bb7a`](https://github.com/stdlib-js/stdlib/commit/511bb7ac01db5fbe958a58c83cd9082a81488eb2) - **refactor:** use `constants/float64/nan` in `stats/strided/dvariancewd` [(#17868)](https://github.com/stdlib-js/stdlib/pull/17868) _(by Kartik)_
+-   [`c6c0796`](https://github.com/stdlib-js/stdlib/commit/c6c0796e73444ef64e7cf34b84e5108746df834a) - **refactor:** use `constants/float64/nan` in `stats/strided/dvariancetk` [(#17867)](https://github.com/stdlib-js/stdlib/pull/17867) _(by Kartik)_
+-   [`24d756c`](https://github.com/stdlib-js/stdlib/commit/24d756c035da28c6145b8d7e5efbce31f50ffd3e) - **refactor:** use `constants/float32/nan` in `stats/strided/smeankbn2` [(#17864)](https://github.com/stdlib-js/stdlib/pull/17864) _(by Kartik)_
+-   [`6c0e472`](https://github.com/stdlib-js/stdlib/commit/6c0e472da3e762989c5fdeb1c826d63055514d54) - **refactor:** use `constants/float32/nan` in `stats/strided/smeankbn` [(#17863)](https://github.com/stdlib-js/stdlib/pull/17863) _(by Kartik)_
+-   [`0c06b86`](https://github.com/stdlib-js/stdlib/commit/0c06b8652d1a1a72af274388b773548fe8045ad9) - **refactor:** use constant in `stats/strided/dnanmidrange` [(#12174)](https://github.com/stdlib-js/stdlib/pull/12174) _(by Harshit-Lalwani, Athan Reines, Mara Averick)_
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - **fix:** use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893) _(by Uday Gund)_
+-   [`15f2347`](https://github.com/stdlib-js/stdlib/commit/15f23473751e025b77a8284df5f2ec4134e6f575) - **fix:** respect offset for single-element inputs across `stats/strided/*` [(#17842)](https://github.com/stdlib-js/stdlib/pull/17842) _(by Philipp Burckhardt)_
+-   [`d049d5f`](https://github.com/stdlib-js/stdlib/commit/d049d5f8545fbbf5e2c816556ce3e4059612ea58) - **fix:** respect index offset for single-element and zero-stride inputs in `stats/strided/*sorted` [(#17836)](https://github.com/stdlib-js/stdlib/pull/17836) _(by Abhay Siri A M)_
+-   [`1e72da2`](https://github.com/stdlib-js/stdlib/commit/1e72da24d2cdd2450a8ce9266af5a9d3dc04390d) - **refactor:** use `constants/float64/nan` in `stats/strided/distances/deuclidean` [(#17749)](https://github.com/stdlib-js/stdlib/pull/17749) _(by Raj Prakash)_
+-   [`d3d7cfd`](https://github.com/stdlib-js/stdlib/commit/d3d7cfdbc0ffa579d17fc4f473b3ca947d82a950) - **refactor:** use `constants/float32/nan` in `stats/strided/smediansorted` [(#17764)](https://github.com/stdlib-js/stdlib/pull/17764) _(by Aryan Sachin)_
+-   [`f1efec6`](https://github.com/stdlib-js/stdlib/commit/f1efec6f421d9d6ec1a5f159f1f3b68c5e15213e) - **docs:** fix out-of-bounds array accesses in C examples [(#17789)](https://github.com/stdlib-js/stdlib/pull/17789) _(by anee3)_
+-   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
+-   [`6698854`](https://github.com/stdlib-js/stdlib/commit/6698854aa30628673b872048cff02ae768d5e44f) - **refactor:** use `constants/float32/nan` in `stats/strided/svarianceyc` [(#17639)](https://github.com/stdlib-js/stdlib/pull/17639) _(by Divyansh joshi)_
+-   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`be88476`](https://github.com/stdlib-js/stdlib/commit/be88476adb6b73d666f8cf053ac96c0c7595e75e) - **feat:** add `stats/strided/pcorr` [(#17437)](https://github.com/stdlib-js/stdlib/pull/17437) _(by Ujjwal Verma)_
+-   [`ab4cfed`](https://github.com/stdlib-js/stdlib/commit/ab4cfed0fc831547169ff9e3f8b4da8549eab6f6) - **refactor:** use `constants/float64/nan` in `stats/strided/dvariancech` [(#17577)](https://github.com/stdlib-js/stdlib/pull/17577) _(by Kartik, Athan Reines)_
+-   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
+-   [`cbbbcd9`](https://github.com/stdlib-js/stdlib/commit/cbbbcd95b041aaccb01ec55524fc82bee4b9e6c2) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`8e4739e`](https://github.com/stdlib-js/stdlib/commit/8e4739e9bc6754b4a1a93741a606b83ef6567e60) - **refactor:** use `constants/float32/nan` in `stats/strided/smeanpw` [(#17579)](https://github.com/stdlib-js/stdlib/pull/17579) _(by Kartik)_
+-   [`021c611`](https://github.com/stdlib-js/stdlib/commit/021c6115302a570c81bcc5c7c54528d39533b2bf) - **refactor:** use `constants/float32/nan` in `stats/strided/smeanpn` [(#17578)](https://github.com/stdlib-js/stdlib/pull/17578) _(by Kartik)_
+-   [`2b92181`](https://github.com/stdlib-js/stdlib/commit/2b9218150c6a6dcc02f13f22e04928f1bd4b078b) - **refactor:** use `constants/float32/nan` in `stats/strided/svariancech` [(#17580)](https://github.com/stdlib-js/stdlib/pull/17580) _(by Kartik, Athan Reines)_
+-   [`f864cd3`](https://github.com/stdlib-js/stdlib/commit/f864cd31f718607894dae7ec2802bf71be8d320e) - **refactor:** use `constants/float64/nan` in `stats/strided/dmeanlipw` [(#17575)](https://github.com/stdlib-js/stdlib/pull/17575) _(by Kartik)_
+-   [`83f29ce`](https://github.com/stdlib-js/stdlib/commit/83f29ce51f6b600dd3c340b3b183379e18fedab4) - **refactor:** use `constants/float64/nan` in `stats/strided/dmidrangeabs` [(#17576)](https://github.com/stdlib-js/stdlib/pull/17576) _(by Kartik)_
+-   [`83c888c`](https://github.com/stdlib-js/stdlib/commit/83c888cf08dce05938e0552a4384bf9c068e4ec8) - **refactor:** use `constants/float64/nan` in `stats/strided/dmeankbn2` [(#17574)](https://github.com/stdlib-js/stdlib/pull/17574) _(by Kartik)_
+-   [`7136ff6`](https://github.com/stdlib-js/stdlib/commit/7136ff6ebf7d63330f2afdca79086b8d9588d1a2) - **refactor:** use `constants/float64/nan` in `stats/strided/dmeankbn` [(#17573)](https://github.com/stdlib-js/stdlib/pull/17573) _(by Kartik)_
+-   [`ab8d81c`](https://github.com/stdlib-js/stdlib/commit/ab8d81cd4464983b31ab2c711833962347165e01) - **refactor:** use `constants/float32/nan` in `stats/strided/svariancetk` [(#17581)](https://github.com/stdlib-js/stdlib/pull/17581) _(by Kartik)_
+-   [`0ccf227`](https://github.com/stdlib-js/stdlib/commit/0ccf227ab035d78e2a942d9c354a9389475487a5) - **refactor:** use `constants/float32/nan` in `stats/strided/svariancewd` [(#17582)](https://github.com/stdlib-js/stdlib/pull/17582) _(by Kartik)_
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`c8ccac5`](https://github.com/stdlib-js/stdlib/commit/c8ccac5c8d043c245dd93959dbb098cde476a113) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`f2136ac`](https://github.com/stdlib-js/stdlib/commit/f2136acfa8ba14f82dc7aa6e56aee91da8db0680) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`86b937c`](https://github.com/stdlib-js/stdlib/commit/86b937c43887e902165d53feccdc8dc9e8b803f4) - **docs:** update namespace table of contents [(#17559)](https://github.com/stdlib-js/stdlib/pull/17559) _(by stdlib-bot)_
 -   [`12ebec1`](https://github.com/stdlib-js/stdlib/commit/12ebec1a486225e13d28f4eef63394978bd1a428) - **refactor:** update `stats/strided/dmeanvarpn` to use separate output arrays [(#16966)](https://github.com/stdlib-js/stdlib/pull/16966) _(by Ujjwal Verma, Athan Reines)_
 -   [`bb2b2b5`](https://github.com/stdlib-js/stdlib/commit/bb2b2b5c4cf483efffda91e1e5ddf5a9f2b5fdf7) - **refactor:** use `constants/float32/nan` in `stats/strided/smeanli` [(#17493)](https://github.com/stdlib-js/stdlib/pull/17493) _(by Kartik)_
@@ -398,18 +436,23 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 27 people contributed to this release. Thank you to the following contributors:
+A total of 33 people contributed to this release. Thank you to the following contributors:
 
 -   AKULA MANOJ
+-   Abhay Siri A M
 -   Aditya Kumar
 -   Anchal Gupta
 -   Arjan-P
+-   Aryan Sachin
 -   Athan Reines
+-   Divyansh joshi
 -   Geo Daoyu
+-   Harshit-Lalwani
 -   Karan Anand
 -   Kartik
 -   Lokesh Ranjan
 -   Manit Roy
+-   Mara Averick
 -   Muhammad Ibrahim
 -   Nakul Krishnakumar
 -   Neeraj Pathak
@@ -417,6 +460,7 @@ A total of 27 people contributed to this release. Thank you to the following con
 -   Partha Das
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
+-   Raj Prakash
 -   Sachin Pangal
 -   Siddhartha Mondal
 -   Subham Mahapatra

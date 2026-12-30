@@ -387,6 +387,7 @@
     "@stdlib/stats-strided-distances-deuclidean": "^0.1.1",
     "@stdlib/stats-strided-distances-dminkowski": "github:stdlib-js/stats-strided-distances-dminkowski#main",
     "@stdlib/stats-strided-distances-dsquared-euclidean": "^0.1.1",
+    "@stdlib/stats-strided-pcorrwd": "github:stdlib-js/stats-strided-pcorrwd#main",
     "@stdlib/strided-base-stride2offset": "^0.1.1",
     "@stdlib/string-base-base64-to-uint8array": "^0.1.1",
     "@stdlib/string-format": "^0.2.3",
